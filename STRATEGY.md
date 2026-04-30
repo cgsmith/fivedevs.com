@@ -160,7 +160,7 @@ These are placeholders / wiring tasks I couldn't do without you:
      requirements — ask first.
    - **Source the assets.** Download proper SVGs from each brand's
      press kit / "About Us" media page, drop into
-     `new-site/public/logos/<slug>.svg`, then update
+     `public/logos/<slug>.svg`, then update
      `src/components/client-logos.tsx` to render `<img>` for entries
      with a `logo` field. Style: grayscale by default, brighten on
      hover, max-height ~32px.
@@ -304,7 +304,7 @@ The faster you can say "no" cleanly, the easier "yes" gets.
   blog/work registries (`src/app/sitemap.ts`)
 - **`/robots.txt`** — allows everything except `/thank-you`; points at
   the sitemap (`src/app/robots.ts`)
-- **`/llms.txt`** at site root (`new-site/public/llms.txt`) — the
+- **`/llms.txt`** at site root (`public/llms.txt`) — the
   emerging convention for telling LLM crawlers what to index. Update
   this when you add or rename pages.
 - **OG metadata** — title/description templates set in root layout.
@@ -328,12 +328,12 @@ Four are wired and visible on Home (full section) and Services
 3. One-business-day response
 4. You own everything (full IP transfer, no subcontracting)
 
-Edit them in `new-site/src/components/guarantees.tsx`.
+Edit them in `src/components/guarantees.tsx`.
 
 ## "How I work" principles
 
 Five principles render on the About page (`HowIWork` component).
-Edit in `new-site/src/components/how-i-work.tsx`.
+Edit in `src/components/how-i-work.tsx`.
 
 ---
 

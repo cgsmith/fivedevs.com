@@ -1,0 +1,34 @@
+# Five Devs
+
+> Senior PHP help for the unglamorous, mission-critical glue between your store, your warehouse, and your books. Fifteen years of e-commerce and 3PL/logistics integration work.
+
+Five Devs is the freelance PHP practice of Chris Smith, operating as Five Devs, LLC out of Henderson, Nevada. Engagements are structured as monthly retainers, time blocks (5/10/20 hours), or fixed-price project sprints, primarily for companies running e-commerce, third-party logistics (3PL), or operational tooling on PHP-based stacks.
+
+Long-term clients have included Pritikin Foods, Americold, Fortune Fulfillment, HD Financial, Butcher Box, Perfect Bar, Vanderose Farms, Potawatomi Business Development, and PERC Engage.
+
+## Pages
+
+- [Home](https://fivedevs.com/): Service overview and positioning
+- [About](https://fivedevs.com/about): Background, principles, and how Chris works
+- [Services](https://fivedevs.com/services): Engagement options, pricing, and self-serve checkout
+- [Work](https://fivedevs.com/work): Selected client engagements and case studies
+- [Contact](https://fivedevs.com/contact): Book an intro call or send a message
+
+## Writing
+
+- [Why I take 'glue work' seriously (and you should too)](https://fivedevs.com/blog/the-glue-job): On the integration code that quietly keeps small businesses shipping
+- [How to hire a senior PHP developer (without getting burned)](https://fivedevs.com/blog/how-to-hire-a-php-dev): Practical buyer's guide for non-technical founders
+- [A pre-launch checklist for connecting your store to a 3PL](https://fivedevs.com/blog/three-pl-integration-checklist): Twelve things to verify before flipping the switch on a new fulfillment integration
+
+## Case studies
+
+- [Pritikin Foods](https://fivedevs.com/work/pritikin-foods): Multi-year e-commerce + 3PL shipping and order parsing pipeline
+- [Americold](https://fivedevs.com/work/americold): Senior PHP work on customer-facing logistics tooling for one of the largest cold-chain warehousing networks in the US
+
+## Contact
+
+- Email: chris@fivedevs.com
+- LinkedIn: https://www.linkedin.com/in/phpguy
+- GitHub: https://github.com/cgsmith
+- Twitter / X: https://twitter.com/cgsmith105
+- Languages: English, German
